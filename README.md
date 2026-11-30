@@ -1,126 +1,120 @@
 ﻿# Python Learning Journey
 
-This repository is a personal learning project where I practice Python fundamentals, small coding exercises, and beginner-friendly mini projects. The goal is to improve problem-solving, coding logic, and confidence in writing Python programs step by step.
+A collection of Python exercises, university lab tasks, and small projects created while learning programming fundamentals.
 
 ## Overview
 
-This repo contains:
-
-- Basic Python practice scripts
-- Lab assignments and exercises
-- Mini projects with user input and logic
-- Small utility tools and experiments
-- A PDF-to-Word converter project
+This repository includes beginner-friendly console programs, list and loop exercises, math calculations, mini projects, and a GUI PDF-to-Word converter.
 
 ## Repository Structure
 
 ```text
 Python_Leaning/
-├── lab_01/
-│   ├── AddOFTwoNum.py
-│   ├── Fundamental.py
-│   ├── NumberChecker.py
-│   ├── RandomModule.py
-│   ├── TimeModule.py
-│   └── second-largest_Num.py
-├── Lab_02/
-│   ├── Circle_Area.py
-│   ├── Convert_heigt_into_feetandInch.py
-│   ├── MathsOper.py
-│   └── Pythagorean_Theorem.py
-├── Lab_03/
-│   ├── Ask_food.py
-│   ├── Cal_Avg_per.py
-│   └── bio_data.py
-├── Lab_04/
-│   ├── AgeToCommit.py
-│   ├── Calculate_avg.py
-│   ├── Chink_Number.py
-│   ├── SalaryCalculator.py
-│   └── TakeInputbyUser.py
-├── Lab_05/
-│   ├── Print29thTable.py
-│   ├── forLoopPrintvol.py
-│   └── printNaturalNum.py
-├── Mini_projects/
-│   ├── Find_Biggest_Number.py
-│   ├── GuseNum.py
-│   ├── Number_Analyze.py
-│   └── Student_Grade_calculator.py
-├── covert_pdf_to_MsWord_file/
-│   ├── convert.py
-│   └── pdf_to_word.py
-├── for_fun/
-│   └── main.py
-├── README.md
-└── .gitignore (if present)
+├── lab_01/                     # Python fundamentals
+├── Lab_02/                     # Math and calculation exercises
+├── Lab_03/                     # User input and basic data collection
+├── Lab_04/                     # Conditional logic and calculations
+├── Lab_05/                     # Loops and number sequences
+├── Lab_06/                     # While loops, functions, nested loops, and prime numbers
+├── Lab_08/                     # Functions, GCD, maximum values, and books
+├── Mini_projects/              # Small applications and number games
+├── covert_pdf_to_MsWord_file/  # PDF-to-Word desktop converter
+├── for_fun/                    # Experimental script
+└── README.md
 ```
 
 ## Topics Covered
 
-The scripts in this repository focus on beginner-level Python topics including:
-
 - Variables and data types
-- Input and output
-- Type conversion
-- Arithmetic and math operations
-- Conditional statements (`if`, `elif`, `else`)
-- Logical operators (`and`, `or`, `not`)
-- Loops (`for`, `while`)
+- User input and string formatting
+- Arithmetic and mathematical operations
+- Conditional statements
+- `for` and `while` loops
+- Nested loops
 - Lists and list operations
-- Functions and return values
-- String handling
-- Problem solving and logic building
-- Basic sorting and number analysis
+- Functions and parameters
+- Prime numbers and factorials
 - Random and time modules
-- GUI-based file conversion
+- Number analysis and sorting
+- GUI applications with Tkinter
+- PDF-to-Word conversion
 
-## Lab Highlights
+## Lab Exercises
 
-### lab_01
-Practice with fundamentals such as variables, simple functions, random values, and time-related operations.
+### Lab 01
 
-### Lab_02
-Math-based exercises including area calculation, unit conversion, and the Pythagorean theorem.
+Introduces Python fundamentals, arithmetic, number checking, built-in modules, and basic problem solving.
 
-### Lab_03
-Input-based scripts and data collection exercises such as bio data and food selection examples.
+### Lab 02
 
-### Lab_04
-Programs related to averages, salary calculations, age-based logic, and general user input processing.
+Contains circle area, height conversion, arithmetic operations, and Pythagorean theorem programs.
 
-### Lab_05
-Loop-based tasks like multiplication tables, sequence printing, and natural number examples.
+### Lab 03
+
+Practices user input and output through food selection, average and percentage calculations, and bio-data collection.
+
+### Lab 04
+
+Includes age checks, average calculations, salary calculations, number classification, and more input-driven programs.
+
+### Lab 05
+
+Focuses on loops through multiplication tables, natural numbers, and sequence printing.
+
+### Lab 06
+
+Covers:
+
+- Interactive `while` loops
+- Function exercises
+- Nested multiplication tables
+- Factorials and series calculations
+- Prime number ranges
+
+### Lab 08
+
+Contains function-based exercises such as favorite book output, finding a maximum value, and calculating the greatest common divisor.
 
 ## Mini Projects
 
-These are small beginner-friendly projects that apply core programming ideas in a more practical way.
+- **Guess the Number** - Random number guessing game
+- **Number Analyzer** - Processes a list of numbers
+- **Find Biggest Number** - Finds the largest entered value
+- **Student Grade Calculator** - Calculates grades from student scores
 
-- Student Grade Calculator
-- Guess the Number
-- Number Analyzer
-- Find Biggest Number
+## PDF-to-Word Converter
 
-## PDF to Word Project
-
-The project located in `covert_pdf_to_MsWord_file/` converts a PDF file into a Word document using Python. It includes a simple graphical interface built with Tkinter.
+The `covert_pdf_to_MsWord_file/` project provides a Windows-friendly Tkinter interface for converting PDF files into `.docx` documents.
 
 ### Requirements
 
+Python 3 and the `pdf2docx` package:
+
 ```bash
-pip install pdf2docx
+py -m pip install pdf2docx
 ```
 
-### Run the app
+Tkinter is included with the standard Python installation on most Windows systems.
+
+### Run the converter
 
 ```bash
-python covert_pdf_to_MsWord_file/pdf_to_word.py
+py covert_pdf_to_MsWord_file/pdf_to_word.py
+```
+
+Select a PDF using the file dialog. The generated Word document is saved beside the original PDF.
+
+An alternate command-line/GUI script is also available:
+
+```bash
+py covert_pdf_to_MsWord_file/convert.py
 ```
 
 ## Getting Started
 
 ### 1. Install Python
-Download and install Python from: https://www.python.org/
+
+Install Python 3 for Windows from <https://www.python.org/>.
 
 ### 2. Clone the repository
 
@@ -129,42 +123,14 @@ git clone https://github.com/ishaqbusiness5666-sudo/Python_Leaning.git
 cd Python_Leaning
 ```
 
-### 3. Run a Python file
+### 3. Run a program
+
+Run a script with `py`:
 
 ```bash
-python lab_01/Fundamental.py
+py lab_01/Fundamental.py
+py Lab_02/Circle_Area.py
+py Lab_04/SalaryCalculator.py
+py Lab_06/C_Exercise/primeNumber.py
+py Mini_projects/Student_Grade_calculator.py
 ```
-
-You can replace the filename with any script you want to run.
-
-## Example Commands
-
-```bash
-python Lab_02/Circle_Area.py
-python Lab_04/SalaryCalculator.py
-python Mini_projects/Student_Grade_calculator.py
-```
-
-## Learning Goals
-
-- Understand Python basics clearly
-- Practice coding everyday
-- Improve logical thinking
-- Build small programs that solve simple problems
-- Gain confidence with Python syntax and structure
-
-## Notes
-
-This repository is still growing as I continue learning. New scripts and projects will be added regularly as my understanding improves.
-
-## Author
-
-Ishaq
-
-## Feedback
-
-Suggestions, improvements, and feedback are always welcome.
-
----
-
-Made with Python and lots of practice.
