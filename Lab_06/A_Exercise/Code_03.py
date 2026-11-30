@@ -1,4 +1,4 @@
-balance = int(input("enter yourbalance1:"))
+balance = int(input("enter your balance :"))
 while True:
     if balance <= 9000:
         continue
