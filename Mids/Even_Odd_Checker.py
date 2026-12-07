@@ -2,7 +2,7 @@
 # 1. Takes an integer from the user.
 # 2. Checks whether the number is even or odd.
 # 3. Prints the result.
-def number_chink(num):
+def number_check(num):
     if(num%2==0):
         return f" The {num} is Even"
     else:
@@ -14,8 +14,8 @@ while(True):
         if(num=="stop"):
             break
         number=int(num)
-        result =number_chink(number)
+        result =number_check(number)
         print(result)
     except ValueError:
-        print("Inviladed Input")
+        print("Invalid Input")
         continue
