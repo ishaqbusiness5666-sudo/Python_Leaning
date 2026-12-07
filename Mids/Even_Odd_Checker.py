@@ -7,9 +7,9 @@ def number_chink(num):
         return f" The {num} is Even"
     else:
         return f"The {num} is Odd"
+print("write stop for stop")
 while(True):
     num=input("Enter a Number : ")
-    print("write stop for stop")
     try:
         if(num=="stop"):
             break
